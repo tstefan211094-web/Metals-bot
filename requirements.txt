@@ -1,0 +1,25 @@
+# Telegram Bot
+python-telegram-bot[job-queue]==21.3
+
+# HTTP requests
+aiohttp==3.9.3
+
+# RSS parsing
+feedparser==6.0.11
+
+# Database
+# sqlite3 - built-in Python
+
+# Utilities
+python-dateutil==2.9.0
+pytz==2024.1
+
+# Optional: pentru logging avansat
+# loguru==0.7.2
+
+# Optional: pentru analiza sentimentului (avansată)
+# textblob==0.18.0
+
+# Optional: pentru grafice (viitor)
+# matplotlib==3.8.3
+# pandas==2.2.1
